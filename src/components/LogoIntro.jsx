@@ -4,8 +4,8 @@ import styles from './LogoIntro.module.css';
 
 const SESSION_KEY = 'ttt_intro_seen';
 const VIDEO_SRC = '/assets/videos/intro.MP4';
-const LOAD_TIMEOUT_MS = 6000;
-const HARD_MAX_TIMEOUT_MS = 12000;
+const LOAD_TIMEOUT_MS = 10000;
+const MIN_PLAYBACK_TIMEOUT_MS = 18000;
 const FADE_DURATION_MS = 380;
 
 function readSessionSeen() {
@@ -118,9 +118,12 @@ export default function LogoIntro() {
     // Record once per browser session so refreshes and route changes never replay
     markSessionSeen();
 
-    // 1. Attempt unmuted autoplay first; 2. If rejected, automatically retry muted
+    // Deterministic playback sequence (no competing autoPlay attribute):
+    // 1. Attempt unmuted playback with original audio track enabled.
+    // 2. If rejected by browser autoplay policy, automatically retry muted.
     const video = videoRef.current;
     if (video) {
+      video.playbackRate = 1;
       const startPlayback = async () => {
         try {
           video.defaultMuted = false;
@@ -147,7 +150,7 @@ export default function LogoIntro() {
       startPlayback();
     }
 
-    // Fail-safe load timeout: reveal site immediately if video never starts playing
+    // Fail-safe load timeout: reveal site if the video never starts playing
     if (!hasStartedPlayingRef.current) {
       loadTimerRef.current = window.setTimeout(() => {
         if (!hasStartedPlayingRef.current) {
@@ -155,11 +158,6 @@ export default function LogoIntro() {
         }
       }, LOAD_TIMEOUT_MS);
     }
-
-    // Hard maximum cap so a stalled video can never block access indefinitely
-    maxTimerRef.current = window.setTimeout(() => {
-      dismissSmooth();
-    }, HARD_MAX_TIMEOUT_MS);
 
     // Watch dynamic prefers-reduced-motion changes
     const motionQuery = window.matchMedia
@@ -185,6 +183,17 @@ export default function LogoIntro() {
       window.clearTimeout(loadTimerRef.current);
       loadTimerRef.current = null;
     }
+    // Arm stall watchdog relative to playback start (never cuts off a healthy full play)
+    if (!maxTimerRef.current) {
+      const video = videoRef.current;
+      const durMs =
+        video && Number.isFinite(video.duration) && video.duration > 0
+          ? video.duration * 1000
+          : 8000;
+      maxTimerRef.current = window.setTimeout(() => {
+        dismissSmooth();
+      }, Math.max(MIN_PLAYBACK_TIMEOUT_MS, durMs + 8000));
+    }
   };
 
   if (stage === 'hidden') return null;
@@ -200,7 +209,6 @@ export default function LogoIntro() {
         ref={videoRef}
         className={styles.video}
         src={VIDEO_SRC}
-        autoPlay
         playsInline
         preload="auto"
         disablePictureInPicture
