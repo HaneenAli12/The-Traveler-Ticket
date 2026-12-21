@@ -1,0 +1,197 @@
+{
+  "ar": {
+    "dir": "rtl",
+    "langName": "العربية",
+    "nav": {
+      "home": "الرئيسية",
+      "destinations": "الوجهات",
+      "services": "خدماتنا",
+      "about": "من نحن",
+      "contact": "تواصل معنا"
+    },
+    "heroHeading": "تذكرة واحدة وذكريات لا تُنسى",
+    "heroScript": "",
+    "slogan": "تذكرة واحدة وذكريات لا تُنسى",
+    "destTitle": "وجهاتنا السياحية",
+    "viewMore": "اعرض المزيد",
+    "viewDetails": "عرض التفاصيل",
+    "servicesTitle": "خدماتنا",
+    "services": [
+      {
+        "title": "حجز تذاكر الطيران والتأشيرات",
+        "description": "خدمة حجز تذاكر الطيران واستخراج التأشيرات السياحية بسهولة ومتابعة مستمرة."
+      },
+      {
+        "title": "تنظيم الرحلات الجماعية",
+        "description": "برامج سفر متكاملة ومخططة بعناية لأجمل الوجهات العالمية بروح شبابية وتنظيم مريح."
+      },
+      {
+        "title": "الإقامة الفندقية المختارة",
+        "description": "فنادق مختارة بعناية تجمع بين الراحة والموقع المميز لتناسب الشباب والعائلات."
+      },
+      {
+        "title": "الانتقالات والجولات السياحية",
+        "description": "انتقالات المطار وجولات منظمة لأبرز المعالم الطبيعية والثقافية."
+      },
+      {
+        "title": "دعم وتواصل مباشر",
+        "description": "متابعة سريعة ومباشرة قبل الرحلة وأثناءها للإجابة عن كل الاستفسارات."
+      }
+    ],
+    "aboutTitle": "من نحن",
+    "aboutText": "تقدم The Traveler Ticket تجارب سفر وسياحة وترفيه واستكشاف متكاملة، بروح شبابية متجددة تجمع بين المتعة والتنظيم الاحترافي الموثوق لتناسب الشباب والعائلات ومختلف الفئات العمرية.",
+    "contactTitle": "تواصل معنا",
+    "followUs": "تابعنا",
+    "priceLbl": "السعر",
+    "durLbl": "المدة",
+    "hotelLbl": "الإقامة",
+    "flightLbl": "الطيران",
+    "incTitle": "الخدمات والأنشطة المشمولة",
+    "notesTitle": "ملاحظات إضافية",
+    "galleryTitle": "معرض الصور",
+    "videoTitle": "فيديو الرحلة",
+    "videoSoon": "فيديو تعريفي للرحلة قريباً",
+    "missingThumb": "الصورة المصغرة الأصلية للفيديو غير متوفرة حالياً",
+    "bookBtn": "تواصل للحجز",
+    "emptyTitle": "لا توجد برامج متاحة حالياً لهذه الوجهة",
+    "emptySub": "نعمل على تجهيز برامج سياحية مميزة قريباً. تواصل معنا عبر واتساب للاستفسار عن الرحلات القادمة.",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundSub": "يبدو أن الصفحة التي تبحث عنها غير متوفرة.",
+    "backHome": "العودة إلى الرئيسية",
+    "menuLabel": "القائمة",
+    "closeLabel": "إغلاق",
+    "intro": {
+      "dialogLabel": "مقدمة شعار The Traveler Ticket"
+    }
+  },
+  "en": {
+    "dir": "ltr",
+    "langName": "English",
+    "nav": {
+      "home": "Home",
+      "destinations": "Destinations",
+      "services": "Services",
+      "about": "About Us",
+      "contact": "Contact Us"
+    },
+    "heroHeading": "The Traveler Ticket",
+    "heroScript": "One Ticket for Lifetime Memories",
+    "slogan": "One Ticket for Lifetime Memories",
+    "destTitle": "Our Destinations",
+    "viewMore": "View More",
+    "viewDetails": "View Details",
+    "servicesTitle": "Our Services",
+    "services": [
+      {
+        "title": "Flight Ticket & Visa Booking",
+        "description": "Hassle-free flight reservations and tourist visa assistance for your upcoming journey."
+      },
+      {
+        "title": "Organized Group Trips",
+        "description": "Carefully planned itineraries across iconic destinations with youthful energy and dependable organization."
+      },
+      {
+        "title": "Curated Hotel Stays",
+        "description": "Comfortable accommodations selected for quality, convenience, and peace of mind."
+      },
+      {
+        "title": "Transfers and Guided Tours",
+        "description": "Seamless airport transfers and organized visits to natural and cultural landmarks."
+      },
+      {
+        "title": "Direct Travel Support",
+        "description": "Fast, human assistance before and during your trip for all inquiries."
+      }
+    ],
+    "aboutTitle": "About Us",
+    "aboutText": "The Traveler Ticket delivers organized travel, tourism, entertainment, and exploration experiences with youthful energy and dependable planning comfortable for travelers of all ages.",
+    "contactTitle": "Contact Us",
+    "followUs": "Follow Us",
+    "priceLbl": "Price",
+    "durLbl": "Duration",
+    "hotelLbl": "Accommodation",
+    "flightLbl": "Flights",
+    "incTitle": "Included Activities & Services",
+    "notesTitle": "Additional Notes",
+    "galleryTitle": "Photo Gallery",
+    "videoTitle": "Trip Video",
+    "videoSoon": "Trip video preview coming soon",
+    "missingThumb": "Original video thumbnail currently unavailable",
+    "bookBtn": "Contact to Book",
+    "emptyTitle": "No Programs Currently Available",
+    "emptySub": "We are preparing exciting programs for this destination. Contact us on WhatsApp to inquire about upcoming trips.",
+    "notFoundTitle": "Page Not Found",
+    "notFoundSub": "The page you are looking for does not exist.",
+    "backHome": "Back to Home",
+    "menuLabel": "Menu",
+    "closeLabel": "Close",
+    "intro": {
+      "dialogLabel": "The Traveler Ticket Logo Intro"
+    }
+  },
+  "tr": {
+    "dir": "ltr",
+    "langName": "Türkçe",
+    "nav": {
+      "home": "Ana Sayfa",
+      "destinations": "Destinasyonlar",
+      "services": "Hizmetler",
+      "about": "Hakkımızda",
+      "contact": "İletişim"
+    },
+    "heroHeading": "The Traveler Ticket",
+    "heroScript": "One Ticket for Lifetime Memories",
+    "slogan": "One Ticket for Lifetime Memories",
+    "destTitle": "Destinasyonlarımız",
+    "viewMore": "Daha Fazla",
+    "viewDetails": "Detayları Gör",
+    "servicesTitle": "Hizmetlerimiz",
+    "services": [
+      {
+        "title": "Uçak Bileti ve Vize Rezervasyonu",
+        "description": "Seyahatiniz için uçak bileti ve turist vizesi işlemlerinde hızlı destek."
+      },
+      {
+        "title": "Organize Grup Turları",
+        "description": "En güzel destinasyonlar için özenle hazırlanmış, genç ve dinamik seyahat programları."
+      },
+      {
+        "title": "Seçkin Otel Konaklaması",
+        "description": "Genç gezginler ve aileler için konforlu ve güvenilir oteller."
+      },
+      {
+        "title": "Transfer ve Rehberli Turlar",
+        "description": "Havalimanı transferleri ve doğa ile kültür turları."
+      },
+      {
+        "title": "Doğrudan Seyahat Desteği",
+        "description": "Seyahat öncesi ve sırasında hızlı ve doğrudan iletişim."
+      }
+    ],
+    "aboutTitle": "Hakkımızda",
+    "aboutText": "The Traveler Ticket, genç ve dinamik ruhu profesyonel organizasyonla birleştirerek her yaştan gezgin için unutulmaz seyahat deneyimleri sunar.",
+    "contactTitle": "İletişim",
+    "followUs": "Bizi Takip Edin",
+    "priceLbl": "Fiyat",
+    "durLbl": "Süre",
+    "hotelLbl": "Konaklama",
+    "flightLbl": "Uçuş",
+    "incTitle": "Dahil Olan Hizmetler ve Turlar",
+    "notesTitle": "Ek Notlar",
+    "galleryTitle": "Fotoğraf Galerisi",
+    "videoTitle": "Tur Videosu",
+    "videoSoon": "Tur video önizlemesi yakında eklenecektir",
+    "missingThumb": "Orijinal video küçük resmi şu anda kullanılamıyor",
+    "bookBtn": "Rezervasyon İçin İletişime Geçin",
+    "emptyTitle": "Şu Anda Aktif Program Bulunmamaktadır",
+    "emptySub": "Bu destinasyon için yeni programlar hazırlıyoruz. Yaklaşan turlar için WhatsApp üzerinden bize ulaşın.",
+    "notFoundTitle": "Sayfa Bulunamadı",
+    "notFoundSub": "Aradığınız sayfa mevcut değil.",
+    "backHome": "Ana Sayfaya Dön",
+    "menuLabel": "Menü",
+    "closeLabel": "Kapat",
+    "intro": {
+      "dialogLabel": "The Traveler Ticket Logo Açılışı"
+    }
+  }
+}

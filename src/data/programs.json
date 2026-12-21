@@ -1,0 +1,191 @@
+[
+  {
+    "id": "istanbul-new-year",
+    "country": "turkey",
+    "category": "europe",
+    "status": "published",
+    "city": {
+      "ar": "إسطنبول",
+      "en": "Istanbul",
+      "tr": "İstanbul"
+    },
+    "title": {
+      "ar": "إسطنبول برأس السنة",
+      "en": "Istanbul New Year's Winter Trip",
+      "tr": "İstanbul Yılbaşı Kış Turu"
+    },
+    "posterImage": "/assets/programs/istanbul-new-year.jpg",
+    "price": {
+      "ar": "29,000 ج.م",
+      "en": "29,000 EGP",
+      "tr": "29.000 EGP"
+    },
+    "duration": {
+      "ar": "6 ليالٍ / 7 أيام",
+      "en": "6 Nights / 7 Days",
+      "tr": "6 Gece / 7 Gün"
+    },
+    "hotel": {
+      "ar": "فندق 3 نجوم بالإفطار",
+      "en": "3-star hotel with breakfast",
+      "tr": "Kahvaltı dahil 3 yıldızlı otel"
+    },
+    "flight": {
+      "ar": "شامل الطيران",
+      "en": "Flight included",
+      "tr": "Uçuş dahil"
+    },
+    "included": {
+      "ar": [
+        "الطيران",
+        "الإقامة الفندقية (فندق 3 نجوم بالإفطار)",
+        "جولات سياحية داخلية",
+        "جزيرة الأميرات",
+        "أنشطة صباحية ومسائية",
+        "معشوقية، أزميت، وبورصة",
+        "سهرة البوسفور"
+      ],
+      "en": [
+        "Flight",
+        "3-star hotel accommodation with breakfast",
+        "Internal sightseeing tours",
+        "Princes' Islands",
+        "Morning and evening activities",
+        "Maşukiye, İzmit, and Bursa",
+        "Bosphorus cruise"
+      ],
+      "tr": [
+        "Uçak bileti",
+        "Kahvaltı dahil 3 yıldızlı otel konaklaması",
+        "Şehir içi gezi turları",
+        "Prens Adaları",
+        "Sabah ve akşam aktiviteleri",
+        "Maşukiye, İzmit ve Bursa",
+        "Boğaz turu"
+      ]
+    },
+    "notes": {
+      "ar": [
+        "تواريخ الانطلاق، اسم الفندق، وجدول الرحلات اليومي متاحة عند التواصل عبر واتساب."
+      ],
+      "en": [
+        "Departure dates, hotel name, flight schedule, and daily itinerary are available upon inquiry via WhatsApp."
+      ],
+      "tr": [
+        "Hareket tarihleri, otel adı ve günlük program detayları WhatsApp üzerinden paylaşılmaktadır."
+      ]
+    },
+    "gallery": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ortak%C3%B6y_Mosque_and_Bosphorus_Bridge.jpg?width=900",
+        "title": { "ar": "مضيق البوسفور وأورتاكوي", "en": "Bosphorus & Ortaköy", "tr": "Boğaziçi ve Ortaköy" }
+      },
+      {
+        "src": "/assets/hero/home-hero.jpg",
+        "title": { "ar": "إسطنبول وبرج الفتاة", "en": "Istanbul & Maiden's Tower", "tr": "İstanbul ve Kız Kulesi" }
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Buyukada_1.jpg?width=900",
+        "title": { "ar": "جزيرة الأميرات", "en": "Princes' Islands", "tr": "Prens Adaları" }
+      }
+    ],
+    "videos": []
+  },
+  {
+    "id": "trabzon-dec-2026",
+    "country": "turkey",
+    "category": "europe",
+    "status": "published",
+    "city": {
+      "ar": "طرابزون",
+      "en": "Trabzon",
+      "tr": "Trabzon"
+    },
+    "title": {
+      "ar": "طرابزون والشمال التركي",
+      "en": "Trabzon & Northern Turkey",
+      "tr": "Trabzon ve Kuzey Türkiye"
+    },
+    "posterImage": "/assets/programs/trabzon-cover.jpg",
+    "price": {
+      "ar": "39,850 ج.م (غرفة مزدوجة)",
+      "en": "39,850 EGP (double room)",
+      "tr": "39.850 EGP (çift kişilik)"
+    },
+    "duration": {
+      "ar": "7 أيام / 6 ليالي",
+      "en": "7 Days / 6 Nights",
+      "tr": "7 Gün / 6 Gece"
+    },
+    "hotel": {
+      "ar": "فندق 4 نجوم بالإفطار اليومي",
+      "en": "4-star hotel with daily breakfast",
+      "tr": "Günlük kahvaltılı 4 yıldızlı otel"
+    },
+    "flight": {
+      "ar": "طيران مباشر من القاهرة إلى طرابزون",
+      "en": "Direct flight from Cairo to Trabzon",
+      "tr": "Kahire’den Trabzon’a direkt uçuş"
+    },
+    "included": {
+      "ar": [
+        "طيران مباشر (القاهرة إلى طرابزون)",
+        "فندق 4 نجوم مع إفطار يومي",
+        "انتقالات المطار والاستاد",
+        "جولات: أوزنجول، آيدر، دير سوميلا، هيديرنيبي، ومدينة طرابزون",
+        "مباراة طرابزون سبور ضد كوجالي سبور (21 ديسمبر) مع خيار VIP عند الاستفسار"
+      ],
+      "en": [
+        "Direct flight (Cairo to Trabzon)",
+        "4-star hotel with daily breakfast",
+        "Airport and stadium transfers",
+        "Tours: Uzungöl, Ayder, Sumela Monastery, Hıdırnebi, and Trabzon city",
+        "Trabzonspor vs Kocaelispor match (21 Dec) with VIP option upon inquiry"
+      ],
+      "tr": [
+        "Direkt uçuş (Kahire - Trabzon)",
+        "Günlük kahvaltılı 4 yıldızlı otel",
+        "Havalimanı ve stadyum transferleri",
+        "Turlar: Uzungöl, Ayder, Sümela Manastırı, Hıdırnebi ve Trabzon",
+        "Trabzonspor - Kocaelispor maçı (21 Aralık), VIP seçeneği bilgi üzerine"
+      ]
+    },
+    "notes": {
+      "ar": [
+        "حالة التوافر: قيد التأكيد (pending_confirmation). الأماكن محدودة، تواصل معنا للتأكيد."
+      ],
+      "en": [
+        "Availability status: Pending Confirmation (pending_confirmation). Limited places; contact us to confirm."
+      ],
+      "tr": [
+        "Müsaitlik durumu: Onay bekliyor (pending_confirmation). Sınırlı kontenjan."
+      ]
+    },
+    "gallery": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_Mosque.jpg?width=900",
+        "title": { "ar": "بحيرة أوزنجول", "en": "Uzungöl", "tr": "Uzungöl" }
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayder_Plateau_%40_Rize-Turkey.JPG?width=900",
+        "title": { "ar": "هضبة آيدر", "en": "Ayder Plateau", "tr": "Ayder Yaylası" }
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumela_From_Across_Valley.JPG?width=900",
+        "title": { "ar": "دير سوميلا", "en": "Sumela Monastery", "tr": "Sümela Manastırı" }
+      }
+    ],
+    "videos": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/share/r/1Ao145VSDn/",
+        "thumbnail": "/assets/videos/trabzon-fb-thumb.jpg",
+        "title": {
+          "ar": "شاهد فيديو رحلة طرابزون والشمال التركي",
+          "en": "Watch Trabzon & Northern Turkey Trip Video",
+          "tr": "Trabzon ve Kuzey Türkiye Turu Videosu"
+        }
+      }
+    ]
+  }
+]

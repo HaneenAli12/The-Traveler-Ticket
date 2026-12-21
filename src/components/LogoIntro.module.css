@@ -1,0 +1,37 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Approved brand colors only: opaque Warm Sand (#F5EFE4) base with subtle Pink (#F04E78) tint */
+  background-color: var(--color-warm-sand);
+  background-image: radial-gradient(
+    circle at center,
+    rgba(240, 78, 120, 0.1) 0%,
+    rgba(245, 239, 228, 1) 72%
+  );
+  opacity: 1;
+  transition: opacity 380ms var(--ease-out);
+  overflow: hidden;
+}
+
+.overlayExiting {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay {
+    transition: none;
+  }
+}

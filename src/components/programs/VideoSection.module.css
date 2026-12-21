@@ -1,0 +1,133 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.gridMulti {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 100%;
+}
+
+.card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: rgba(34, 41, 34, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  color: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+
+.thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 350ms var(--ease-out);
+}
+
+.card:hover .thumb {
+  transform: scale(1.04);
+}
+
+.missingThumb {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: rgba(34, 41, 34, 0.92);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 18px;
+  font-size: 12.5px;
+  color: rgba(245, 239, 228, 0.78);
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(34, 41, 34, 0.28) 0%,
+    rgba(34, 41, 34, 0.42) 50%,
+    rgba(34, 41, 34, 0.84) 100%
+  );
+}
+
+.platformBadge {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  z-index: 2;
+  background: rgba(34, 41, 34, 0.78);
+  color: var(--color-warm-sand);
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 800;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+}
+
+.playBtn {
+  position: relative;
+  z-index: 2;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--color-pink);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 28px rgba(240, 78, 120, 0.55);
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  transition: transform 220ms var(--ease-out);
+}
+
+.card:hover .playBtn {
+  transform: scale(1.08);
+}
+
+.captionBar {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  z-index: 2;
+  padding: 14px 20px;
+  text-align: start;
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--color-white);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.placeholderText {
+  position: relative;
+  z-index: 2;
+  margin-top: 14px;
+  font-size: 15.5px;
+  color: var(--color-warm-sand);
+  max-width: 460px;
+  padding: 0 16px;
+}
+
+@media (max-width: 768px) {
+  .gridMulti {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,114 @@
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import destinationsData from '../../data/destinations.json';
+import { useLanguage } from '../../i18n/LanguageContext';
+import { FacebookIcon, InstagramIcon, MailIcon, TikTokIcon, YouTubeIcon } from '../common/Icons';
+import styles from './Footer.module.css';
+
+export default function Footer() {
+  const { lang, t } = useLanguage();
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const handleServicesClick = (e) => {
+    e.preventDefault();
+    if (location.pathname !== '/') {
+      navigate('/');
+      setTimeout(() => {
+        document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
+    } else {
+      document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  // Exactly four services under the single Services heading, in approved order
+  const footerServices = [
+    t.services[0],
+    t.services[2],
+    t.services[1],
+    t.services[3]
+  ].filter(Boolean);
+
+  return (
+    <footer className={styles.footer} id="contact">
+      <div className={styles.grid}>
+        <div>
+          <img className={styles.logo} src="/assets/brand/logo-white.png" alt="The Traveler Ticket" />
+          <div className={styles.slogan}>{t.slogan}</div>
+        </div>
+
+        <div>
+          <h4 className={styles.heading}>{t.destTitle}</h4>
+          <div className={styles.linkList}>
+            {destinationsData.map((cat) => (
+              <Link key={cat.id} to={`/destinations/${cat.id}`}>
+                {cat.name[lang]}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div data-testid="footer-services">
+          <h4 className={styles.heading}>{t.servicesTitle}</h4>
+          <div className={styles.linkList}>
+            {footerServices.map((srv, idx) => (
+              <a key={idx} href="/#services" onClick={handleServicesClick}>
+                {srv.title}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h4 className={styles.heading}>{t.contactTitle}</h4>
+          <div className={styles.emailList}>
+            <a className={styles.emailItem} href="mailto:booking@thetravelerticket.com">
+              <MailIcon />
+              <span className={styles.emailAddr}>booking@thetravelerticket.com</span>
+            </a>
+            <a className={styles.emailItem} href="mailto:info@thetravelerticket.com">
+              <MailIcon />
+              <span className={styles.emailAddr}>info@thetravelerticket.com</span>
+            </a>
+          </div>
+
+          <h4 className={styles.heading} style={{ fontSize: '14px' }}>{t.followUs}</h4>
+          <div className={styles.socialRow}>
+            <a
+              className={styles.socialLink}
+              href="https://www.facebook.com/share/1JAvbMjVvu/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <FacebookIcon />
+            </a>
+            <a
+              className={styles.socialLink}
+              href="https://www.instagram.com/thetravelerticket?avpt=MWU5NWUyazQwcXE4ZA%3D%3D&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <InstagramIcon />
+            </a>
+            <span className={styles.socialPlaceholder} title="TikTok URL pending" aria-label="TikTok">
+              <TikTokIcon />
+            </span>
+            <a
+              className={styles.socialLink}
+              href="https://youtube.com/@thetravelerticket?si=P4YPcwFSB9phlxuW"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="The Traveler Ticket on YouTube"
+            >
+              <YouTubeIcon />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className={styles.copyright}>© 2026 The Traveler Ticket</div>
+    </footer>
+  );
+}

@@ -1,0 +1,31 @@
+:root {
+  /* Official Approved Brand Palette */
+  --color-pink: #F04E78;
+  --color-dark-olive: #486038;
+  --color-light-olive: #90B880;
+  --color-warm-sand: #F5EFE4;
+  --color-charcoal: #222922;
+  --color-white: #FFFFFF;
+
+  --glass-nav-light: rgba(255, 255, 255, 0.56);
+  --glass-dark: rgba(34, 41, 34, 0.72);
+
+  /* Official Brand Typography */
+  --font-ar-heading: 'Noto Kufi Arabic', sans-serif;
+  --font-ar-body: 'Cairo', sans-serif;
+  --font-en-heading: 'Quicksand', 'Nunito', sans-serif;
+  --font-en-body: 'Nunito', sans-serif;
+  --font-accent: 'Caveat', cursive;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 4px 14px rgba(34, 41, 34, 0.07);
+  --shadow-md: 0 12px 32px rgba(34, 41, 34, 0.14);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --nav-height-desktop: 56px;
+  --nav-height-mobile: 52px;
+}

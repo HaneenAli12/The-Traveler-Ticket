@@ -1,0 +1,171 @@
+[
+  {
+    "id": "turkey",
+    "category": "europe",
+    "geoRegion": "Europe/Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_lake_and_town.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_lake_and_town.jpg?width=1400",
+    "name": { "ar": "تركيا", "en": "Turkey", "tr": "Türkiye" }
+  },
+  {
+    "id": "france",
+    "category": "europe",
+    "geoRegion": "Europe",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=1400",
+    "name": { "ar": "فرنسا", "en": "France", "tr": "Fransa" }
+  },
+  {
+    "id": "italy",
+    "category": "europe",
+    "geoRegion": "Europe",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=1400",
+    "name": { "ar": "إيطاليا", "en": "Italy", "tr": "İtalya" }
+  },
+  {
+    "id": "spain",
+    "category": "europe",
+    "geoRegion": "Europe",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=1400",
+    "name": { "ar": "إسبانيا", "en": "Spain", "tr": "İspanya" }
+  },
+  {
+    "id": "austria",
+    "category": "europe",
+    "geoRegion": "Europe",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Sch%C3%B6nbrunn_Wien_2014.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Sch%C3%B6nbrunn_Wien_2014.jpg?width=1400",
+    "name": { "ar": "النمسا", "en": "Austria", "tr": "Avusturya" }
+  },
+  {
+    "id": "united-kingdom",
+    "category": "europe",
+    "geoRegion": "Europe",
+    "cities": ["london"],
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_from_Shad_Thames.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_from_Shad_Thames.jpg?width=1400",
+    "name": { "ar": "المملكة المتحدة", "en": "United Kingdom", "tr": "Birleşik Krallık" }
+  },
+  {
+    "id": "india",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=1400",
+    "name": { "ar": "الهند", "en": "India", "tr": "Hindistan" }
+  },
+  {
+    "id": "china",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=1400",
+    "name": { "ar": "الصين", "en": "China", "tr": "Çin" }
+  },
+  {
+    "id": "japan",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji_2023.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji_2023.jpg?width=1400",
+    "name": { "ar": "اليابان", "en": "Japan", "tr": "Japonya" }
+  },
+  {
+    "id": "uae",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg?width=1400",
+    "name": { "ar": "الإمارات العربية المتحدة", "en": "United Arab Emirates", "tr": "Birleşik Arap Emirlikleri" }
+  },
+  {
+    "id": "saudi-arabia",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Farid_Palace,_AlUla,_Saudi_Arabia_(2024).jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Farid_Palace,_AlUla,_Saudi_Arabia_(2024).jpg?width=1400",
+    "name": { "ar": "المملكة العربية السعودية", "en": "Saudi Arabia", "tr": "Suudi Arabistan" }
+  },
+  {
+    "id": "kuwait",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuwait_City_Skyline_2.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuwait_City_Skyline_2.jpg?width=1400",
+    "name": { "ar": "الكويت", "en": "Kuwait", "tr": "Kuveyt" }
+  },
+  {
+    "id": "lebanon",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Raouche.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Raouche.jpg?width=1400",
+    "name": { "ar": "لبنان", "en": "Lebanon", "tr": "Lübnan" }
+  },
+  {
+    "id": "qatar",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha_skyline.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha_skyline.jpg?width=1400",
+    "name": { "ar": "قطر", "en": "Qatar", "tr": "Katar" }
+  },
+  {
+    "id": "oman",
+    "category": "asia",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Qaboos_Grand_Mosque_(1).jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Qaboos_Grand_Mosque_(1).jpg?width=1400",
+    "name": { "ar": "عُمان", "en": "Oman", "tr": "Umman" }
+  },
+  {
+    "id": "algeria",
+    "category": "africa",
+    "geoRegion": "Africa",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Algiers_coast.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Algiers_coast.jpg?width=1400",
+    "name": { "ar": "الجزائر", "en": "Algeria", "tr": "Cezayir" }
+  },
+  {
+    "id": "tunisia",
+    "category": "africa",
+    "geoRegion": "Africa",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi_Bou_Said_01.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi_Bou_Said_01.jpg?width=1400",
+    "name": { "ar": "تونس", "en": "Tunisia", "tr": "Tunus" }
+  },
+  {
+    "id": "morocco",
+    "category": "africa",
+    "geoRegion": "Africa",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Chefchaouen_-_blue_city_in_Morocco.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Chefchaouen_-_blue_city_in_Morocco.jpg?width=1400",
+    "name": { "ar": "المغرب", "en": "Morocco", "tr": "Fas" }
+  },
+  {
+    "id": "egypt",
+    "category": "africa",
+    "geoRegion": "Africa",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=1400",
+    "name": { "ar": "مصر", "en": "Egypt", "tr": "Mısır" }
+  },
+  {
+    "id": "maldives",
+    "category": "islands",
+    "geoRegion": "Asia",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Maldives_Islands_-_Flickr_-_nattu.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Maldives_Islands_-_Flickr_-_nattu.jpg?width=1400",
+    "name": { "ar": "المالديف", "en": "Maldives", "tr": "Maldivler" }
+  },
+  {
+    "id": "new-zealand",
+    "category": "islands",
+    "geoRegion": "Oceania",
+    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/MilfordSound.jpg?width=900",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/MilfordSound.jpg?width=1400",
+    "name": { "ar": "نيوزيلندا", "en": "New Zealand", "tr": "Yeni Zelanda" }
+  }
+]

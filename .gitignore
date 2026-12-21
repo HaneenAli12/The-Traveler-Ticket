@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.DS_Store
+Thumbs.db
+Notes/
+APPROVED_UI_UPDATES_REPORT.md
+FINAL_UI_REFINEMENTS_REPORT.md
