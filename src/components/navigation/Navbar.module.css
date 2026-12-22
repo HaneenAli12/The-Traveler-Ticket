@@ -7,10 +7,16 @@
   align-items: center;
   padding: 6px 32px;
   height: var(--nav-height-desktop);
-  background: var(--glass-nav-light);
+  background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(34, 41, 34, 0.08);
+  transition: background 240ms ease, border-color 240ms ease;
+}
+
+.navbarOnHero {
+  background: rgba(255, 255, 255, 0.20);
+  border-bottom-color: rgba(255, 255, 255, 0.22);
 }
 
 .logoWrap {
@@ -25,6 +31,10 @@
   min-width: 180px;
   width: auto;
   object-fit: contain;
+}
+
+.navbarOnHero .logoImg {
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.30));
 }
 
 .navLinks {
@@ -47,6 +57,17 @@
 .navLink:hover,
 .navLinkActive {
   color: var(--color-pink);
+  border-bottom-color: var(--color-pink);
+}
+
+.navbarOnHero .navLink {
+  color: var(--color-white);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.navbarOnHero .navLink:hover,
+.navbarOnHero .navLinkActive {
+  color: var(--color-white);
   border-bottom-color: var(--color-pink);
 }
 
@@ -79,6 +100,19 @@
 
 .langTrigger:hover {
   background: var(--color-dark-olive);
+  color: var(--color-white);
+}
+
+.navbarOnHero .langTrigger,
+.navbarOnHero .hamburger {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.78);
+  color: var(--color-white);
+}
+
+.navbarOnHero .langTrigger:hover,
+.navbarOnHero .hamburger:hover {
+  background: rgba(255, 255, 255, 0.28);
   color: var(--color-white);
 }
 

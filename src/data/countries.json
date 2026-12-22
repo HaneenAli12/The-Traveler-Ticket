@@ -3,7 +3,10 @@
     "id": "turkey",
     "category": "europe",
     "geoRegion": "Europe/Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_lake_and_town.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/turkey-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/turkey-hero.webp",
+    "heroPositionDesktop": "50% 25%",
+    "heroPositionMobile": "center center",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_lake_and_town.jpg?width=1400",
     "name": { "ar": "تركيا", "en": "Turkey", "tr": "Türkiye" }
   },
@@ -11,7 +14,10 @@
     "id": "france",
     "category": "europe",
     "geoRegion": "Europe",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/france-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/france-hero.webp",
+    "heroPositionDesktop": "50% 18%",
+    "heroPositionMobile": "center center",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=1400",
     "name": { "ar": "فرنسا", "en": "France", "tr": "Fransa" }
   },
@@ -19,7 +25,8 @@
     "id": "italy",
     "category": "europe",
     "geoRegion": "Europe",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/italy-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/italy-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=1400",
     "name": { "ar": "إيطاليا", "en": "Italy", "tr": "İtalya" }
   },
@@ -27,7 +34,10 @@
     "id": "spain",
     "category": "europe",
     "geoRegion": "Europe",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/spain-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/spain-hero.webp",
+    "heroPositionDesktop": "50% 18%",
+    "heroPositionMobile": "center center",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=1400",
     "name": { "ar": "إسبانيا", "en": "Spain", "tr": "İspanya" }
   },
@@ -35,7 +45,10 @@
     "id": "austria",
     "category": "europe",
     "geoRegion": "Europe",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Sch%C3%B6nbrunn_Wien_2014.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/austria-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/austria-hero.webp",
+    "heroPositionDesktop": "50% 18%",
+    "heroPositionMobile": "center center",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Sch%C3%B6nbrunn_Wien_2014.jpg?width=1400",
     "name": { "ar": "النمسا", "en": "Austria", "tr": "Avusturya" }
   },
@@ -44,7 +57,8 @@
     "category": "europe",
     "geoRegion": "Europe",
     "cities": ["london"],
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_from_Shad_Thames.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/europe/united-kingdom-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/europe/united-kingdom-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_Bridge_from_Shad_Thames.jpg?width=1400",
     "name": { "ar": "المملكة المتحدة", "en": "United Kingdom", "tr": "Birleşik Krallık" }
   },
@@ -130,42 +144,53 @@
     "name": { "ar": "عُمان", "en": "Oman", "tr": "Umman" }
   },
   {
-    "id": "algeria",
+    "id": "egypt",
     "category": "africa",
     "geoRegion": "Africa",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Algiers_coast.jpg?width=900",
-    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Algiers_coast.jpg?width=1400",
-    "name": { "ar": "الجزائر", "en": "Algeria", "tr": "Cezayir" }
+    "coverImage": "/assets/destinations/countries/africa/egypt-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/africa/egypt-hero.webp",
+    "heroPositionDesktop": "50% 22%",
+    "heroPositionMobile": "center center",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=1400",
+    "name": { "ar": "مصر", "en": "Egypt", "tr": "Mısır" }
   },
   {
     "id": "tunisia",
     "category": "africa",
     "geoRegion": "Africa",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi_Bou_Said_01.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/africa/tunisia-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/africa/tunisia-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidi_Bou_Said_01.jpg?width=1400",
     "name": { "ar": "تونس", "en": "Tunisia", "tr": "Tunus" }
+  },
+  {
+    "id": "algeria",
+    "category": "africa",
+    "geoRegion": "Africa",
+    "coverImage": "/assets/destinations/countries/africa/algeria-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/africa/algeria-hero.webp",
+    "heroPositionDesktop": "50% 26%",
+    "heroPositionMobile": "center center",
+    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Algiers_coast.jpg?width=1400",
+    "name": { "ar": "الجزائر", "en": "Algeria", "tr": "Cezayir" }
   },
   {
     "id": "morocco",
     "category": "africa",
     "geoRegion": "Africa",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Chefchaouen_-_blue_city_in_Morocco.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/africa/morocco-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/africa/morocco-hero.webp",
+    "heroPositionDesktop": "50% 20%",
+    "heroPositionMobile": "center center",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Chefchaouen_-_blue_city_in_Morocco.jpg?width=1400",
     "name": { "ar": "المغرب", "en": "Morocco", "tr": "Fas" }
-  },
-  {
-    "id": "egypt",
-    "category": "africa",
-    "geoRegion": "Africa",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=900",
-    "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=1400",
-    "name": { "ar": "مصر", "en": "Egypt", "tr": "Mısır" }
   },
   {
     "id": "maldives",
     "category": "islands",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Maldives_Islands_-_Flickr_-_nattu.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/islands/maldives-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/islands/maldives-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Maldives_Islands_-_Flickr_-_nattu.jpg?width=1400",
     "name": { "ar": "المالديف", "en": "Maldives", "tr": "Maldivler" }
   },
@@ -173,7 +198,8 @@
     "id": "new-zealand",
     "category": "islands",
     "geoRegion": "Oceania",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/MilfordSound.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/islands/new-zealand-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/islands/new-zealand-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/MilfordSound.jpg?width=1400",
     "name": { "ar": "نيوزيلندا", "en": "New Zealand", "tr": "Yeni Zelanda" }
   }

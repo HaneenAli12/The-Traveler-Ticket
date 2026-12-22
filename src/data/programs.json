@@ -15,6 +15,7 @@
       "tr": "İstanbul Yılbaşı Kış Turu"
     },
     "posterImage": "/assets/programs/istanbul-new-year.jpg",
+    "backgroundImage": "/assets/programs/turkey-uzungol-bg.jpg",
     "price": {
       "ar": "29,000 ج.م",
       "en": "29,000 EGP",
@@ -77,7 +78,7 @@
     },
     "gallery": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ortak%C3%B6y_Mosque_and_Bosphorus_Bridge.jpg?width=900",
+        "src": "/assets/programs/istanbul/ortakoy-bosphorus.jpg",
         "title": { "ar": "مضيق البوسفور وأورتاكوي", "en": "Bosphorus & Ortaköy", "tr": "Boğaziçi ve Ortaköy" }
       },
       {
@@ -85,7 +86,7 @@
         "title": { "ar": "إسطنبول وبرج الفتاة", "en": "Istanbul & Maiden's Tower", "tr": "İstanbul ve Kız Kulesi" }
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Buyukada_1.jpg?width=900",
+        "src": "/assets/programs/istanbul/buyukada-princes-islands.jpg",
         "title": { "ar": "جزيرة الأميرات", "en": "Princes' Islands", "tr": "Prens Adaları" }
       }
     ],
@@ -107,6 +108,7 @@
       "tr": "Trabzon ve Kuzey Türkiye"
     },
     "posterImage": "/assets/programs/trabzon-cover.jpg",
+    "backgroundImage": "/assets/programs/turkey-uzungol-bg.jpg",
     "price": {
       "ar": "39,850 ج.م (غرفة مزدوجة)",
       "en": "39,850 EGP (double room)",
@@ -163,15 +165,15 @@
     },
     "gallery": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Uzung%C3%B6l_Mosque.jpg?width=900",
+        "src": "/assets/programs/trabzon/uzungol-lake-mosque.jpg",
         "title": { "ar": "بحيرة أوزنجول", "en": "Uzungöl", "tr": "Uzungöl" }
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayder_Plateau_%40_Rize-Turkey.JPG?width=900",
+        "src": "/assets/programs/trabzon/ayder-plateau.jpg",
         "title": { "ar": "هضبة آيدر", "en": "Ayder Plateau", "tr": "Ayder Yaylası" }
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumela_From_Across_Valley.JPG?width=900",
+        "src": "/assets/programs/trabzon/sumela-monastery.jpg",
         "title": { "ar": "دير سوميلا", "en": "Sumela Monastery", "tr": "Sümela Manastırı" }
       }
     ],

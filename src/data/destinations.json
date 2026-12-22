@@ -1,5 +1,20 @@
 [
   {
+    "id": "africa",
+    "image": "/assets/destinations/continents/africa-card.webp",
+    "heroImageDesktop": "/assets/destinations/continents/africa-hero.webp",
+    "name": {
+      "ar": "أفريقيا",
+      "en": "Africa",
+      "tr": "Afrika"
+    },
+    "preview": {
+      "ar": "مصر، تونس، الجزائر...",
+      "en": "Egypt, Morocco, Tunisia...",
+      "tr": "Mısır, Fas, Tunus..."
+    }
+  },
+  {
     "id": "asia",
     "image": "/assets/destinations/continents/asia-card.webp",
     "heroImageDesktop": "/assets/destinations/continents/asia-hero.webp",
@@ -12,21 +27,6 @@
       "ar": "الإمارات، السعودية، اليابان...",
       "en": "UAE, Saudi Arabia, Japan...",
       "tr": "BAE, Suudi Arabistan, Japonya..."
-    }
-  },
-  {
-    "id": "africa",
-    "image": "/assets/destinations/continents/africa-card.webp",
-    "heroImageDesktop": "/assets/destinations/continents/africa-hero.webp",
-    "name": {
-      "ar": "أفريقيا",
-      "en": "Africa",
-      "tr": "Afrika"
-    },
-    "preview": {
-      "ar": "مصر، المغرب، تونس...",
-      "en": "Egypt, Morocco, Tunisia...",
-      "tr": "Mısır, Fas, Tunus..."
     }
   },
   {

@@ -186,7 +186,7 @@ function main() {
   for (const entry of routes) {
     const extraHead =
       entry.route === '/'
-        ? '    <link id="ttt-hero-preload" rel="preload" as="image" href="/assets/hero/home-hero.jpg" fetchpriority="high" />'
+        ? '    <link id="ttt-hero-preload" rel="preload" as="image" href="/assets/hero/home-hero.webp" fetchpriority="high" />'
         : '';
     writeRouteHtml(entry.outFile, stampHtml(baseHtml, entry.seo, extraHead));
   }

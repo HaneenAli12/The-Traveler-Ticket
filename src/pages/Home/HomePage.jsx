@@ -16,10 +16,10 @@ export default function HomePage() {
       <header className={styles.hero}>
         <img
           className={styles.heroBg}
-          src="/assets/hero/home-hero.jpg"
+          src="/assets/hero/home-hero.webp"
           alt="The Traveler Ticket"
-          width={1366}
-          height={745}
+          width={1920}
+          height={900}
           loading="eager"
           fetchPriority="high"
           decoding="async"

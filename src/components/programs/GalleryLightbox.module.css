@@ -64,9 +64,15 @@
 }
 
 .closeBtn {
-  position: absolute;
-  top: 20px;
+  position: fixed;
+  top: calc(var(--nav-height-desktop) + 16px + env(safe-area-inset-top, 0px));
   inset-inline-end: 24px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
   background: var(--color-pink);
   color: var(--color-white);
   border: none;
@@ -76,6 +82,23 @@
   font-size: 22px;
   font-weight: 800;
   cursor: pointer;
+}
+
+.closeIcon {
+  display: block;
+}
+
+@media (min-width: 961px) {
+  .lightbox {
+    padding-top: calc(var(--nav-height-desktop) + 24px);
+  }
+}
+
+@media (max-width: 960px) {
+  .closeBtn {
+    top: calc(var(--nav-height-mobile) + 16px + env(safe-area-inset-top, 0px));
+    inset-inline-end: 16px;
+  }
 }
 
 @media (max-width: 768px) {

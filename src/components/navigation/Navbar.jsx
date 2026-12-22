@@ -13,10 +13,20 @@ export default function Navbar() {
   const { lang, setLang, t } = useLanguage();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const langRef = useRef(null);
   const scrollTimerRef = useRef(null);
   const location = useLocation();
   const navigate = useNavigate();
+
+  const onDarkHero = location.pathname === '/' && !scrolled;
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [location.pathname]);
 
   useEffect(() => () => {
     if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
@@ -84,11 +94,11 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className={styles.navbar} aria-label="Primary Navigation">
+      <nav className={`${styles.navbar} ${onDarkHero ? styles.navbarOnHero : ''}`} aria-label="Primary Navigation">
         <Link className={styles.logoWrap} to="/" onClick={() => setDrawerOpen(false)}>
           <img
             className={styles.logoImg}
-            src="/assets/brand/logo-color-nav.webp"
+            src={onDarkHero ? '/assets/brand/logo-white-footer.webp' : '/assets/brand/logo-color-nav.webp'}
             alt="The Traveler Ticket"
             width={480}
             height={150}

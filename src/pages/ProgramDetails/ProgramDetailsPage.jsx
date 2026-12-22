@@ -38,7 +38,7 @@ export default function ProgramDetailsPage() {
   const bookHref = buildWhatsAppUrl(`${program.title[lang]} (${program.price[lang]}) - ${t.bookBtn}`);
 
   return (
-    <div className={styles.programPage} style={{ backgroundImage: `url('${country.backgroundImage}')` }}>
+    <div className={styles.programPage} style={{ backgroundImage: `url('${program.backgroundImage || country.backgroundImage}')` }}>
       <div className={styles.scrim} />
       <div className={styles.inner}>
         <nav className="breadcrumb" aria-label="Breadcrumb">
