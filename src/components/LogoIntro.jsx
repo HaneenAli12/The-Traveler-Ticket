@@ -209,6 +209,8 @@ export default function LogoIntro() {
         ref={videoRef}
         className={styles.video}
         src={VIDEO_SRC}
+        width={720}
+        height={1280}
         playsInline
         preload="auto"
         disablePictureInPicture

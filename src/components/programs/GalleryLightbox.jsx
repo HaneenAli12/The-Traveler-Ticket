@@ -29,7 +29,15 @@ export default function GalleryLightbox({ images = [] }) {
               className={styles.thumbBtn}
               onClick={() => setActive({ src: item.src, title })}
             >
-              <img className={styles.thumbImg} src={item.src} alt={title} loading="lazy" />
+              <img
+                className={styles.thumbImg}
+                src={item.src}
+                alt={title}
+                width={400}
+                height={300}
+                loading="lazy"
+                decoding="async"
+              />
               {title && <div className={styles.thumbTitle}>{title}</div>}
             </button>
           );

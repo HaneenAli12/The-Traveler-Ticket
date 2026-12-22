@@ -57,8 +57,11 @@
 
 .posterImg {
   width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
   max-height: 540px;
   object-fit: contain;
+  object-position: center;
 }
 
 .glassPanel {

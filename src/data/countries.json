@@ -52,7 +52,8 @@
     "id": "india",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/india-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/india-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=1400",
     "name": { "ar": "الهند", "en": "India", "tr": "Hindistan" }
   },
@@ -60,7 +61,8 @@
     "id": "china",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/china-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/china-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=1400",
     "name": { "ar": "الصين", "en": "China", "tr": "Çin" }
   },
@@ -68,7 +70,8 @@
     "id": "japan",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji_2023.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/japan-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/japan-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji_2023.jpg?width=1400",
     "name": { "ar": "اليابان", "en": "Japan", "tr": "Japonya" }
   },
@@ -76,7 +79,8 @@
     "id": "uae",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/uae-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/uae-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg?width=1400",
     "name": { "ar": "الإمارات العربية المتحدة", "en": "United Arab Emirates", "tr": "Birleşik Arap Emirlikleri" }
   },
@@ -84,7 +88,8 @@
     "id": "saudi-arabia",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Farid_Palace,_AlUla,_Saudi_Arabia_(2024).jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/saudi-arabia-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/saudi-arabia-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Farid_Palace,_AlUla,_Saudi_Arabia_(2024).jpg?width=1400",
     "name": { "ar": "المملكة العربية السعودية", "en": "Saudi Arabia", "tr": "Suudi Arabistan" }
   },
@@ -92,7 +97,8 @@
     "id": "kuwait",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuwait_City_Skyline_2.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/kuwait-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/kuwait-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuwait_City_Skyline_2.jpg?width=1400",
     "name": { "ar": "الكويت", "en": "Kuwait", "tr": "Kuveyt" }
   },
@@ -100,7 +106,8 @@
     "id": "lebanon",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Raouche.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/lebanon-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/lebanon-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Raouche.jpg?width=1400",
     "name": { "ar": "لبنان", "en": "Lebanon", "tr": "Lübnan" }
   },
@@ -108,7 +115,8 @@
     "id": "qatar",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha_skyline.jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/qatar-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/qatar-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Doha_skyline.jpg?width=1400",
     "name": { "ar": "قطر", "en": "Qatar", "tr": "Katar" }
   },
@@ -116,7 +124,8 @@
     "id": "oman",
     "category": "asia",
     "geoRegion": "Asia",
-    "coverImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Qaboos_Grand_Mosque_(1).jpg?width=900",
+    "coverImage": "/assets/destinations/countries/asia/oman-card.webp",
+    "heroImageDesktop": "/assets/destinations/countries/asia/oman-hero.webp",
     "backgroundImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Qaboos_Grand_Mosque_(1).jpg?width=1400",
     "name": { "ar": "عُمان", "en": "Oman", "tr": "Umman" }
   },

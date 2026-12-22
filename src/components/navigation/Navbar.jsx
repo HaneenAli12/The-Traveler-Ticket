@@ -80,7 +80,14 @@ export default function Navbar() {
     <>
       <nav className={styles.navbar} aria-label="Primary Navigation">
         <Link className={styles.logoWrap} to="/" onClick={() => setDrawerOpen(false)}>
-          <img className={styles.logoImg} src="/assets/brand/logo-color.png" alt="The Traveler Ticket" />
+          <img
+            className={styles.logoImg}
+            src="/assets/brand/logo-color.png"
+            alt="The Traveler Ticket"
+            width={2220}
+            height={695}
+            decoding="async"
+          />
         </Link>
 
         <ul className={styles.navLinks}>
@@ -160,7 +167,15 @@ export default function Navbar() {
         aria-hidden={!drawerOpen}
       >
         <div className={styles.drawerHeader}>
-          <img className={styles.drawerLogo} src="/assets/brand/logo-color.png" alt="The Traveler Ticket" />
+          <img
+            className={styles.drawerLogo}
+            src="/assets/brand/logo-color.png"
+            alt="The Traveler Ticket"
+            width={2220}
+            height={695}
+            loading="lazy"
+            decoding="async"
+          />
           <button
             type="button"
             className={styles.drawerClose}

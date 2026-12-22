@@ -1,5 +1,5 @@
 import { useLanguage } from '../../i18n/LanguageContext';
-import { isSafeExternalUrl } from '../../utils/whatsapp';
+import { isSafeExternalUrl, isSafeImageUrl } from '../../utils/whatsapp';
 import { PlayIcon } from '../common/Icons';
 import styles from './VideoSection.module.css';
 
@@ -26,6 +26,7 @@ export default function VideoSection({ videos = [] }) {
     <div className={`${styles.grid} ${validVideos.length > 1 ? styles.gridMulti : ''}`}>
       {validVideos.map((video, idx) => {
         const title = video.title?.[lang] || video.title?.en || video.platform || t.videoTitle;
+        const safeThumb = isSafeImageUrl(video.thumbnail) ? video.thumbnail.trim() : null;
         return (
           <a
             key={`${video.url}-${idx}`}
@@ -35,8 +36,14 @@ export default function VideoSection({ videos = [] }) {
             rel="noopener noreferrer"
             aria-label={title}
           >
-            {video.thumbnail ? (
-              <img className={styles.thumb} src={video.thumbnail} alt={title} loading="lazy" />
+            {safeThumb ? (
+              <img
+                className={styles.thumb}
+                src={safeThumb}
+                alt={title}
+                loading="lazy"
+                decoding="async"
+              />
             ) : (
               <div className={styles.missingThumb}>{t.missingThumb}</div>
             )}

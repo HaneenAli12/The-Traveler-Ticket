@@ -152,13 +152,13 @@
     },
     "notes": {
       "ar": [
-        "حالة التوافر: قيد التأكيد (pending_confirmation). الأماكن محدودة، تواصل معنا للتأكيد."
+        "حالة التوافر: قيد التأكيد. الأماكن محدودة، تواصل معنا للتأكيد."
       ],
       "en": [
-        "Availability status: Pending Confirmation (pending_confirmation). Limited places; contact us to confirm."
+        "Availability status: Pending Confirmation. Limited places; contact us to confirm."
       ],
       "tr": [
-        "Müsaitlik durumu: Onay bekliyor (pending_confirmation). Sınırlı kontenjan."
+        "Müsaitlik durumu: Onay bekliyor. Sınırlı kontenjan."
       ]
     },
     "gallery": [

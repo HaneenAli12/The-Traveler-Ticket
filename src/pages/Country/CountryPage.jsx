@@ -1,11 +1,15 @@
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import destinationsData from '../../data/destinations.json';
 import countriesData from '../../data/countries.json';
 import { useLanguage } from '../../i18n/LanguageContext';
+import { useSeo } from '../../hooks/useSeo';
+import { buildCountrySeo } from '../../utils/seo';
 import { getPublishedProgramsByCountry } from '../../utils/programs';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { WhatsAppIcon } from '../../components/common/Icons';
 import NotFoundPage from '../NotFound/NotFoundPage';
+import ResponsiveHeroImage from '../../components/common/ResponsiveHeroImage';
 import styles from './CountryPage.module.css';
 
 export default function CountryPage() {
@@ -14,9 +18,16 @@ export default function CountryPage() {
 
   const category = destinationsData.find((c) => c.id === categoryId);
   const country = countriesData.find((c) => c.id === countryId && c.category === categoryId);
+  const programs = useMemo(
+    () => (country ? getPublishedProgramsByCountry(country.id) : []),
+    [country]
+  );
+  const seo = useMemo(
+    () => (category && country ? buildCountrySeo(category, country, programs, t, lang) : null),
+    [category, country, programs, t, lang]
+  );
+  useSeo(seo);
   if (!category || !country) return <NotFoundPage />;
-
-  const programs = getPublishedProgramsByCountry(country.id);
 
   // Group published programs dynamically by city (preserving data order)
   const cityGroups = [];
@@ -38,12 +49,19 @@ export default function CountryPage() {
 
   return (
     <>
-      <header className={styles.innerHero} style={{ backgroundImage: `url('${country.backgroundImage}')` }}>
+      <header className={styles.innerHero}>
+        <ResponsiveHeroImage
+          desktopSrc={country.heroImageDesktop}
+          mobileSrc={country.heroImageMobile}
+          fallbackSrc={country.backgroundImage}
+          desktopPosition={country.heroPositionDesktop || country.heroPosition}
+          mobilePosition={country.heroPositionMobile || country.heroPosition}
+        />
         <div className={styles.scrim} />
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <Link to="/">{t.nav.home}</Link>
           <span>/</span>
-          <Link to={`/destinations/${category.id}`}>{category.name[lang]}</Link>
+          <Link to={`/destinations/${category.id}/`}>{category.name[lang]}</Link>
           <span>/</span>
           <span>{country.name[lang]}</span>
         </nav>
@@ -61,15 +79,20 @@ export default function CountryPage() {
                 {group.programs.map((program) => (
                   <Link
                     key={program.id}
-                    to={`/destinations/${category.id}/${country.id}/${program.id}`}
+                    to={`/destinations/${category.id}/${country.id}/${program.id}/`}
                     className={styles.programCard}
                   >
-                    <img
-                      className={styles.programImg}
-                      src={program.posterImage}
-                      alt={program.title[lang]}
-                      loading="lazy"
-                    />
+                    <div className={styles.programMedia}>
+                      <img
+                        className={styles.programImg}
+                        src={program.posterImage}
+                        alt={program.title[lang]}
+                        width={1920}
+                        height={1080}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
                     <div className={styles.programBody}>
                       <div>
                         <h3 className={styles.programTitle}>{program.title[lang]}</h3>
@@ -91,7 +114,7 @@ export default function CountryPage() {
           ))
         ) : (
           <div className={styles.emptyState}>
-            <h3>{t.emptyTitle}</h3>
+            <h2>{t.emptyTitle}</h2>
             <p>{t.emptySub}</p>
             <a
               className="btn-book"

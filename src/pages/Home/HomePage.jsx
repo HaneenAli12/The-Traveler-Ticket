@@ -1,15 +1,29 @@
+import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import destinationsData from '../../data/destinations.json';
 import { useLanguage } from '../../i18n/LanguageContext';
+import { useSeo } from '../../hooks/useSeo';
+import { buildHomeSeo } from '../../utils/seo';
 import styles from './HomePage.module.css';
 
 export default function HomePage() {
   const { lang, t } = useLanguage();
+  const seo = useMemo(() => buildHomeSeo(t, lang), [t, lang]);
+  useSeo(seo);
 
   return (
     <>
       <header className={styles.hero}>
-        <img className={styles.heroBg} src="/assets/hero/home-hero.jpg" alt="The Traveler Ticket" />
+        <img
+          className={styles.heroBg}
+          src="/assets/hero/home-hero.jpg"
+          alt="The Traveler Ticket"
+          width={1366}
+          height={745}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
+        />
         <div className={styles.heroScrim} />
         <div className={styles.heroContent}>
           {lang === 'ar' && <div className={styles.heroBrandPlain}>The Traveler Ticket</div>}
@@ -27,9 +41,16 @@ export default function HomePage() {
         </h2>
         <div className={styles.grid4}>
           {destinationsData.map((cat) => (
-            <Link key={cat.id} to={`/destinations/${cat.id}`} className={styles.destCard}>
+            <Link key={cat.id} to={`/destinations/${cat.id}/`} className={styles.destCard}>
               <div className={styles.destMedia}>
-                <img src={cat.image} alt={cat.name[lang]} loading="lazy" />
+                <img
+                  src={cat.image}
+                  alt={cat.name[lang]}
+                  width={1600}
+                  height={1200}
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
               <div className={styles.destBody}>
                 <h3>{cat.name[lang]}</h3>
@@ -71,7 +92,10 @@ export default function HomePage() {
             className={styles.aboutImg}
             src="/assets/about/about-us.jpg"
             alt={t.aboutTitle}
+            width={2336}
+            height={1752}
             loading="lazy"
+            decoding="async"
           />
         </div>
       </section>

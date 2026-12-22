@@ -1,8 +1,11 @@
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import destinationsData from '../../data/destinations.json';
 import countriesData from '../../data/countries.json';
 import programsData from '../../data/programs.json';
 import { useLanguage } from '../../i18n/LanguageContext';
+import { useSeo } from '../../hooks/useSeo';
+import { buildProgramSeo } from '../../utils/seo';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { WhatsAppIcon } from '../../components/common/Icons';
 import GalleryLightbox from '../../components/programs/GalleryLightbox';
@@ -14,13 +17,22 @@ export default function ProgramDetailsPage() {
   const { categoryId, countryId, programId } = useParams();
   const { lang, t } = useLanguage();
 
-  const program = programsData.find(
-    (p) => p.id === programId && p.country === countryId && p.status === 'published'
-  );
   const category = destinationsData.find((c) => c.id === categoryId);
-  const country = countriesData.find((c) => c.id === countryId);
+  const country = countriesData.find((c) => c.id === countryId && c.category === categoryId);
+  const program = programsData.find(
+    (p) =>
+      p.id === programId &&
+      p.country === countryId &&
+      p.category === categoryId &&
+      p.status === 'published'
+  );
+  const seo = useMemo(
+    () => (category && country && program ? buildProgramSeo(category, country, program, t, lang) : null),
+    [category, country, program, t, lang]
+  );
+  useSeo(seo);
 
-  if (!program || !category || !country) return <NotFoundPage />;
+  if (!category || !country || !program) return <NotFoundPage />;
 
   const bookHref = buildWhatsAppUrl(`${program.title[lang]} (${program.price[lang]}) - ${t.bookBtn}`);
 
@@ -31,9 +43,9 @@ export default function ProgramDetailsPage() {
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <Link to="/">{t.nav.home}</Link>
           <span>/</span>
-          <Link to={`/destinations/${category.id}`}>{category.name[lang]}</Link>
+          <Link to={`/destinations/${category.id}/`}>{category.name[lang]}</Link>
           <span>/</span>
-          <Link to={`/destinations/${category.id}/${country.id}`}>{country.name[lang]}</Link>
+          <Link to={`/destinations/${category.id}/${country.id}/`}>{country.name[lang]}</Link>
           <span>/</span>
           <span>{program.city[lang]}</span>
         </nav>
@@ -45,7 +57,16 @@ export default function ProgramDetailsPage() {
 
         {/* 1. Program Cover (Promotional Poster) */}
         <div className={styles.posterWrap}>
-          <img className={styles.posterImg} src={program.posterImage} alt={program.title[lang]} />
+          <img
+            className={styles.posterImg}
+            src={program.posterImage}
+            alt={program.title[lang]}
+            width={1920}
+            height={1080}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+          />
         </div>
 
         {/* 2. Program Details */}

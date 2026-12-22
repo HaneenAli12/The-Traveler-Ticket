@@ -33,15 +33,23 @@ export default function Footer() {
     <footer className={styles.footer} id="contact">
       <div className={styles.grid}>
         <div>
-          <img className={styles.logo} src="/assets/brand/logo-white.png" alt="The Traveler Ticket" />
+          <img
+            className={styles.logo}
+            src="/assets/brand/logo-white.png"
+            alt="The Traveler Ticket"
+            width={2220}
+            height={695}
+            loading="lazy"
+            decoding="async"
+          />
           <div className={styles.slogan}>{t.slogan}</div>
         </div>
 
         <div>
-          <h4 className={styles.heading}>{t.destTitle}</h4>
+          <h2 className={styles.heading}>{t.destTitle}</h2>
           <div className={styles.linkList}>
             {destinationsData.map((cat) => (
-              <Link key={cat.id} to={`/destinations/${cat.id}`}>
+              <Link key={cat.id} to={`/destinations/${cat.id}/`}>
                 {cat.name[lang]}
               </Link>
             ))}
@@ -49,7 +57,7 @@ export default function Footer() {
         </div>
 
         <div data-testid="footer-services">
-          <h4 className={styles.heading}>{t.servicesTitle}</h4>
+          <h2 className={styles.heading}>{t.servicesTitle}</h2>
           <div className={styles.linkList}>
             {footerServices.map((srv, idx) => (
               <a key={idx} href="/#services" onClick={handleServicesClick}>
@@ -60,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className={styles.heading}>{t.contactTitle}</h4>
+          <h2 className={styles.heading}>{t.contactTitle}</h2>
           <div className={styles.emailList}>
             <a className={styles.emailItem} href="mailto:booking@thetravelerticket.com">
               <MailIcon />
@@ -72,7 +80,7 @@ export default function Footer() {
             </a>
           </div>
 
-          <h4 className={styles.heading} style={{ fontSize: '14px' }}>{t.followUs}</h4>
+          <h3 className={styles.heading} style={{ fontSize: '14px' }}>{t.followUs}</h3>
           <div className={styles.socialRow}>
             <a
               className={styles.socialLink}
@@ -92,9 +100,15 @@ export default function Footer() {
             >
               <InstagramIcon />
             </a>
-            <span className={styles.socialPlaceholder} title="TikTok URL pending" aria-label="TikTok">
+            <a
+              className={styles.socialLink}
+              href="https://www.tiktok.com/@the.travelerticket"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="The Traveler Ticket on TikTok"
+            >
               <TikTokIcon />
-            </span>
+            </a>
             <a
               className={styles.socialLink}
               href="https://youtube.com/@thetravelerticket?si=P4YPcwFSB9phlxuW"

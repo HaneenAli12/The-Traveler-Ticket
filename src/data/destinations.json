@@ -1,21 +1,8 @@
 [
   {
-    "id": "europe",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_300.jpg?width=1000",
-    "name": {
-      "ar": "أوروبا",
-      "en": "Europe",
-      "tr": "Avrupa"
-    },
-    "preview": {
-      "ar": "تركيا، فرنسا، إيطاليا...",
-      "en": "Turkey, France, Italy...",
-      "tr": "Türkiye, Fransa, İtalya..."
-    }
-  },
-  {
     "id": "asia",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji_from_Lake_Kawaguchi.jpg?width=1000",
+    "image": "/assets/destinations/continents/asia-card.webp",
+    "heroImageDesktop": "/assets/destinations/continents/asia-hero.webp",
     "name": {
       "ar": "آسيا",
       "en": "Asia",
@@ -29,7 +16,8 @@
   },
   {
     "id": "africa",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti-Landscape-2012.JPG?width=1000",
+    "image": "/assets/destinations/continents/africa-card.webp",
+    "heroImageDesktop": "/assets/destinations/continents/africa-hero.webp",
     "name": {
       "ar": "أفريقيا",
       "en": "Africa",
@@ -42,8 +30,24 @@
     }
   },
   {
+    "id": "europe",
+    "image": "/assets/destinations/continents/europe-card.webp",
+    "heroImageDesktop": "/assets/destinations/continents/europe-hero.webp",
+    "name": {
+      "ar": "أوروبا",
+      "en": "Europe",
+      "tr": "Avrupa"
+    },
+    "preview": {
+      "ar": "تركيا، فرنسا، إيطاليا...",
+      "en": "Turkey, France, Italy...",
+      "tr": "Türkiye, Fransa, İtalya..."
+    }
+  },
+  {
     "id": "islands",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maldives_(Unsplash_ZEfzyduAyJU).jpg?width=1000",
+    "image": "/assets/destinations/islands/island-card.webp",
+    "heroImageDesktop": "/assets/destinations/islands/island-hero.webp",
     "name": {
       "ar": "الجزر",
       "en": "Islands",
