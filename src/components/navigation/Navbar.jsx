@@ -14,8 +14,13 @@ export default function Navbar() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const langRef = useRef(null);
+  const scrollTimerRef = useRef(null);
   const location = useLocation();
   const navigate = useNavigate();
+
+  useEffect(() => () => {
+    if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
+  }, []);
 
   const navItems = [
     { key: 'home', label: t.nav.home, to: '/' },
@@ -67,7 +72,8 @@ export default function Navbar() {
       const id = to.slice(2);
       if (location.pathname !== '/') {
         navigate('/');
-        setTimeout(() => {
+        if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
+        scrollTimerRef.current = window.setTimeout(() => {
           document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
         }, 120);
       } else {
@@ -82,10 +88,10 @@ export default function Navbar() {
         <Link className={styles.logoWrap} to="/" onClick={() => setDrawerOpen(false)}>
           <img
             className={styles.logoImg}
-            src="/assets/brand/logo-color.png"
+            src="/assets/brand/logo-color-nav.webp"
             alt="The Traveler Ticket"
-            width={2220}
-            height={695}
+            width={480}
+            height={150}
             decoding="async"
           />
         </Link>
@@ -169,10 +175,10 @@ export default function Navbar() {
         <div className={styles.drawerHeader}>
           <img
             className={styles.drawerLogo}
-            src="/assets/brand/logo-color.png"
+            src="/assets/brand/logo-color-nav.webp"
             alt="The Traveler Ticket"
-            width={2220}
-            height={695}
+            width={480}
+            height={150}
             loading="lazy"
             decoding="async"
           />

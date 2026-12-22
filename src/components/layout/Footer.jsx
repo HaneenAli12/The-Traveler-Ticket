@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import destinationsData from '../../data/destinations.json';
 import { useLanguage } from '../../i18n/LanguageContext';
@@ -8,12 +9,18 @@ export default function Footer() {
   const { lang, t } = useLanguage();
   const location = useLocation();
   const navigate = useNavigate();
+  const scrollTimerRef = useRef(null);
+
+  useEffect(() => () => {
+    if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
+  }, []);
 
   const handleServicesClick = (e) => {
     e.preventDefault();
     if (location.pathname !== '/') {
       navigate('/');
-      setTimeout(() => {
+      if (scrollTimerRef.current) window.clearTimeout(scrollTimerRef.current);
+      scrollTimerRef.current = window.setTimeout(() => {
         document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
       }, 120);
     } else {
@@ -35,10 +42,10 @@ export default function Footer() {
         <div>
           <img
             className={styles.logo}
-            src="/assets/brand/logo-white.png"
+            src="/assets/brand/logo-white-footer.webp"
             alt="The Traveler Ticket"
-            width={2220}
-            height={695}
+            width={480}
+            height={150}
             loading="lazy"
             decoding="async"
           />

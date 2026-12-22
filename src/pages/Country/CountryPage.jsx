@@ -5,7 +5,7 @@ import countriesData from '../../data/countries.json';
 import { useLanguage } from '../../i18n/LanguageContext';
 import { useSeo } from '../../hooks/useSeo';
 import { buildCountrySeo } from '../../utils/seo';
-import { getPublishedProgramsByCountry } from '../../utils/programs';
+import { getPosterWebpSrcSet, getPublishedProgramsByCountry } from '../../utils/programs';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
 import { WhatsAppIcon } from '../../components/common/Icons';
 import NotFoundPage from '../NotFound/NotFoundPage';
@@ -83,15 +83,29 @@ export default function CountryPage() {
                     className={styles.programCard}
                   >
                     <div className={styles.programMedia}>
-                      <img
-                        className={styles.programImg}
-                        src={program.posterImage}
-                        alt={program.title[lang]}
-                        width={1920}
-                        height={1080}
-                        loading="lazy"
-                        decoding="async"
-                      />
+                      {(() => {
+                        const webpSrcSet = getPosterWebpSrcSet(program.posterImage);
+                        return (
+                          <picture>
+                            {webpSrcSet && (
+                              <source
+                                type="image/webp"
+                                srcSet={webpSrcSet}
+                                sizes="(max-width: 768px) calc(100vw - 36px), 340px"
+                              />
+                            )}
+                            <img
+                              className={styles.programImg}
+                              src={program.posterImage}
+                              alt={program.title[lang]}
+                              width={1920}
+                              height={1080}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </picture>
+                        );
+                      })()}
                     </div>
                     <div className={styles.programBody}>
                       <div>

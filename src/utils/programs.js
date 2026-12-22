@@ -34,3 +34,16 @@ export function formatProgramCount(count, lang) {
 
   return { text: `${count} Mevcut Program`, active: true };
 }
+
+// Derived responsive WebP poster variants mapped from original JPEG paths so
+// programs.json, og:image, and SEO validation continue referencing originals cleanly.
+const POSTER_WEBP_VARIANTS = {
+  '/assets/programs/istanbul-new-year.jpg':
+    '/assets/programs/istanbul-new-year-800.webp 800w, /assets/programs/istanbul-new-year-1600.webp 1600w',
+  '/assets/programs/trabzon-cover.jpg':
+    '/assets/programs/trabzon-cover-800.webp 800w, /assets/programs/trabzon-cover-1600.webp 1600w',
+};
+
+export function getPosterWebpSrcSet(posterImage) {
+  return POSTER_WEBP_VARIANTS[posterImage] || null;
+}

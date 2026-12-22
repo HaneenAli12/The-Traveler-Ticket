@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import translations from './translations.json';
 
 const SUPPORTED_LANGS = ['ar', 'en', 'tr'];
@@ -28,14 +28,19 @@ export function LanguageProvider({ children }) {
     }
   }, [lang, t.dir]);
 
-  const setLang = (nextLang) => {
+  const setLang = useCallback((nextLang) => {
     if (SUPPORTED_LANGS.includes(nextLang)) {
       setLangState(nextLang);
     }
-  };
+  }, []);
+
+  const value = useMemo(
+    () => ({ lang, setLang, t, supportedLangs: SUPPORTED_LANGS }),
+    [lang, setLang, t]
+  );
 
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t, supportedLangs: SUPPORTED_LANGS }}>
+    <LanguageContext.Provider value={value}>
       {children}
     </LanguageContext.Provider>
   );

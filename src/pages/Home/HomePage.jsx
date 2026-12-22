@@ -88,15 +88,22 @@ export default function HomePage() {
             </h2>
             <p className={styles.aboutText}>{t.aboutText}</p>
           </div>
-          <img
-            className={styles.aboutImg}
-            src="/assets/about/about-us.jpg"
-            alt={t.aboutTitle}
-            width={2336}
-            height={1752}
-            loading="lazy"
-            decoding="async"
-          />
+          <picture>
+            <source
+              type="image/webp"
+              srcSet="/assets/about/about-us-800.webp 800w, /assets/about/about-us-1200.webp 1200w"
+              sizes="(max-width: 768px) calc(100vw - 36px), 576px"
+            />
+            <img
+              className={styles.aboutImg}
+              src="/assets/about/about-us.jpg"
+              alt={t.aboutTitle}
+              width={2336}
+              height={1752}
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         </div>
       </section>
     </>

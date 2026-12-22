@@ -44,6 +44,7 @@ function stripManagedSeoTags(html) {
     .replace(/\s*<meta\s+[^>]*name=["'](?:description|robots|twitter:card|twitter:title|twitter:description|twitter:image|twitter:image:alt)["'][^>]*\/?>/gi, '')
     .replace(/\s*<meta\s+[^>]*property=["']og:(?:title|description|type|url|site_name|locale|image|image:width|image:height|image:alt)["'][^>]*\/?>/gi, '')
     .replace(/\s*<link\s+[^>]*rel=["']canonical["'][^>]*\/?>/gi, '')
+    .replace(/\s*<link\s+[^>]*id=["']ttt-hero-preload["'][^>]*\/?>/gi, '')
     .replace(/\s*<script\s+[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, '');
 }
 
@@ -93,9 +94,9 @@ function buildSeoHeadTags(seo) {
   return lines.join('\n');
 }
 
-function stampHtml(baseHtml, seo) {
+function stampHtml(baseHtml, seo, extraHeadTags = '') {
   const cleaned = stripManagedSeoTags(baseHtml);
-  const seoBlock = buildSeoHeadTags(seo);
+  const seoBlock = extraHeadTags ? `${buildSeoHeadTags(seo)}\n${extraHeadTags}` : buildSeoHeadTags(seo);
   const vpRegex = /(<meta\s+name=["']viewport["'][^>]*\/?>)/i;
   if (!vpRegex.test(cleaned)) {
     throw new Error('Could not locate viewport meta tag in dist/index.html');
@@ -181,9 +182,13 @@ function main() {
     seo: buildNotFoundSeo(t, DEFAULT_LANG),
   });
 
-  // Stamp and write all route HTML files
+  // Stamp and write all route HTML files (preload homepage hero strictly on "/")
   for (const entry of routes) {
-    writeRouteHtml(entry.outFile, stampHtml(baseHtml, entry.seo));
+    const extraHead =
+      entry.route === '/'
+        ? '    <link id="ttt-hero-preload" rel="preload" as="image" href="/assets/hero/home-hero.jpg" fetchpriority="high" />'
+        : '';
+    writeRouteHtml(entry.outFile, stampHtml(baseHtml, entry.seo, extraHead));
   }
 
   // Persist route manifest in memory? Write stdout summary only (keeps dist clean of extra metadata JSON!)

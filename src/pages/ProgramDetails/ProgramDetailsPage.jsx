@@ -7,6 +7,7 @@ import { useLanguage } from '../../i18n/LanguageContext';
 import { useSeo } from '../../hooks/useSeo';
 import { buildProgramSeo } from '../../utils/seo';
 import { buildWhatsAppUrl } from '../../utils/whatsapp';
+import { getPosterWebpSrcSet } from '../../utils/programs';
 import { WhatsAppIcon } from '../../components/common/Icons';
 import GalleryLightbox from '../../components/programs/GalleryLightbox';
 import VideoSection from '../../components/programs/VideoSection';
@@ -57,16 +58,30 @@ export default function ProgramDetailsPage() {
 
         {/* 1. Program Cover (Promotional Poster) */}
         <div className={styles.posterWrap}>
-          <img
-            className={styles.posterImg}
-            src={program.posterImage}
-            alt={program.title[lang]}
-            width={1920}
-            height={1080}
-            loading="eager"
-            fetchPriority="high"
-            decoding="async"
-          />
+          {(() => {
+            const webpSrcSet = getPosterWebpSrcSet(program.posterImage);
+            return (
+              <picture>
+                {webpSrcSet && (
+                  <source
+                    type="image/webp"
+                    srcSet={webpSrcSet}
+                    sizes="(max-width: 768px) calc(100vw - 36px), 1120px"
+                  />
+                )}
+                <img
+                  className={styles.posterImg}
+                  src={program.posterImage}
+                  alt={program.title[lang]}
+                  width={1920}
+                  height={1080}
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </picture>
+            );
+          })()}
         </div>
 
         {/* 2. Program Details */}
